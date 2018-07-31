@@ -1,4 +1,4 @@
-I am starting this list to coordinate people staying together if they want to. If you don't want to any of the fields (obviously exception being name) it is totally okay.
+This list is to help folks coordinate if they plan to stay together or nearby if they want to. If you don't want to fill any of the fields (obviously exception being name) it is totally okay.
 
 
 | Name     | Arrival Date | Hotel | Notes |
